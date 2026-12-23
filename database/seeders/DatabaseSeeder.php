@@ -108,7 +108,7 @@ class DatabaseSeeder extends Seeder
         );
 
         Submission::updateOrCreate(
-            ['assignment_id' => $tugas1->id, 'student_id' => $mahasiswa1->id],
+            ['assignment_id' => $tugas1->id, 'student_id' => $mahasiswa1->id, 'user_id' => $mahasiswa1->id],
             [
                 'jawaban' => 'Saya membuat CRUD dengan controller, model, dan view Blade.',
                 'submitted_at' => now(),
